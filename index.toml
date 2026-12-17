@@ -126,10 +126,6 @@ file = "config/epicvanguard-common.toml"
 hash = "a5f4628795e85b66350b51bab4b7f669c326525018b31a4ca58eb710556fa1ac"
 
 [[files]]
-file = "config/experienceobelisk-common.toml"
-hash = "e1a2f6b2c8c710d0d0ff0d649309a9dc160781d94041e172bc9c20893dbe7de1"
-
-[[files]]
 file = "config/ferritecore-mixin.toml"
 hash = "c164439c632aa7c95c07edec5cfef74b8e2d5671a8445a781deeb4de7ad0c8b6"
 
@@ -154,15 +150,6 @@ preserve = true
 [[files]]
 file = "config/functionalstorage/functionalstorage-common.toml"
 hash = "e646ca8ec332583e1de2c8d18d4c66a4e2f8aa55c2919d5a65063e3ec88aeb0c"
-
-[[files]]
-file = "config/grimal-client.toml"
-hash = "295b6460f58b515feee066113cdc3ded9491ea8dcc06699afad2ec9942cf8d28"
-preserve = true
-
-[[files]]
-file = "config/grimal-common.toml"
-hash = "342cd863732c2242fbccc2d2ed0744df3603491b1423909e0ff78e15c271d9a9"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -325,10 +312,6 @@ hash = "fad9aea710ec3508eab562cd8f2b5f8e2dda6ee1c5fb1fe818f90ce253017f66"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "cc9db08ca3f44714cf14117fb1772eed88c9cc3272fea6d17e657292c8799fe0"
-
-[[files]]
-file = "config/morevillagers-common.toml"
-hash = "8c01f6e1d4a19cdb19d6e21eee4430b984b988bcfe4ac21b5e9d31fbf1737002"
 
 [[files]]
 file = "config/mowziesmobs-client.toml"

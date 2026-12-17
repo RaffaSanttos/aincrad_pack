@@ -14,7 +14,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Arquivos que nunca entram no index (ferramentas do repositório, não do jogo).
 IGNORE = re.compile(
     r"^(\.git/|\.gitignore$|\.gitattributes$|\.packwizignore$|tools/|index\.toml$|pack\.toml$"
-    r"|README\.md$|.*\.bat$|.*\.ps1$)"
+    r"|README\.md$|MELHORIAS\.md$|.*\.bat$|.*\.ps1$)"
 )
 
 # Configs que o jogador costuma ajustar: o instalador cria se faltarem, mas não sobrescreve depois.
