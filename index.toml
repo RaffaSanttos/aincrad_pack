@@ -521,16 +521,16 @@ file = "config/waystones-common.toml"
 hash = "88e50a993e2368fd822d968ed0254eb6afa914cc4dd42747d8817137f6bd3b7b"
 
 [[files]]
-file = "mods/AincradMarket 0.6.1 [1.20.1].jar"
-hash = "ddb9d268cb2b873be9d76a37f1eb19e397937b6356e022e0ffe57ea9a73f2cc6"
+file = "mods/AincradMarket 0.7.0 [1.20.1].jar"
+hash = "9db4a74306475de62c35484aef9aaece7b76f9f4769ce6cd5087bbebc8ef1b55"
 
 [[files]]
 file = "mods/Epic Arcana 1.0.4 [1.20.1].jar"
 hash = "5b6a08fab5ec1eab85d6ce50138dba40be6298e00107c767e3bb98179873aa17"
 
 [[files]]
-file = "mods/EpicVanguard 1.0.25 [1.20.1].jar"
-hash = "4dbb306f273f17b1aa897095118aecf8230b180f7abde84c0d33cc7c7e8a02fb"
+file = "mods/EpicVanguard 1.1.0 [1.20.1].jar"
+hash = "8f98542d5e9bd6957f648f40d00660380f53c83868f2230354a977e41aca192b"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
