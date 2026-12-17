@@ -634,6 +634,10 @@ hash = "5ec0c37f3f4ad07a40c10376668bca80334ddb7ad2bab06eb4de8f7aac339c8e"
 metafile = true
 
 [[files]]
+file = "mods/enhancedequipmentdisplay-forge-1.20.1-1.2.jar"
+hash = "ef54e9bc3c43799a7d9e8c3e8acfe5e2bb3822ea22e5a9c16beca4438a845694"
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "fbad2488da791994cbb4a0541e2dd22c536dbe6ca8f7edfdd9af12120e283fd2"
 metafile = true
