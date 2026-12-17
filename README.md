@@ -6,11 +6,14 @@ Modpack para Forge 1.20.1 (Forge 47.4.28), no formato [packwiz](https://packwiz.
 
 - `pack.toml`: nome, versão do pack e versões do Minecraft e do Forge.
 - `index.toml`: lista de todos os arquivos com seus hashes. É gerado, então não edite à mão.
-- `mods/*.pw.toml`: mods baixados do Modrinth. Cada arquivo guarda o link e o hash do jar.
-- `mods/*.jar`: mods que não estão no Modrinth, entre eles os mods próprios. Ficam no Git como arquivos normais, sem LFS. Com LFS, as URLs raw do GitHub devolvem só o ponteiro, não o jar.
+- `mods/*.pw.toml`: mods baixados de fora. Cada arquivo guarda de onde o jar vem e o hash dele.
+  - Os do Modrinth têm o link direto.
+  - Os do CurseForge (MineColonies, Structurize, BlockUI e Domum) têm `mode = "metadata:curseforge"` com o project-id e o file-id. O instalador busca o link na API do CurseForge.
+- `mods/*.jar`: mods que não estão em nenhum dos dois sites, entre eles os mods próprios. Ficam no Git como arquivos normais, sem LFS. Com LFS, as URLs raw do GitHub devolvem só o ponteiro, não o jar.
 - `config/`: configs dos mods. As configs de cliente têm `preserve = true`: são criadas no primeiro uso e depois não sobrescrevem os seus ajustes.
 - `resourcepacks/`: o GrimDark BattlePack em `.zip`.
 - `tools/refresh.py`: regenera o `index.toml`. Faz o mesmo que o `packwiz refresh`.
+- `tools/update_curseforge.py`: mostra se há versão nova dos mods do CurseForge. Com `--apply`, atualiza os metafiles e roda o refresh. O MineColonies fica sempre no snapshot mais novo.
 - `MELHORIAS.md`: lista de melhorias planejadas. Fica fora do index, então não vai para o jogo.
 
 ## Jogar (Prism Launcher)

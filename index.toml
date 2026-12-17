@@ -561,8 +561,9 @@ hash = "0484b975d66fd7f59e0533191ff46fbb1a44df12263591ce3dadbb3b87f3d527"
 metafile = true
 
 [[files]]
-file = "mods/blockui-1.20.1-1.0.194-snapshot.jar"
-hash = "80f613d9b41753411c290c01b215672c149c51222e993f124dcd1e7720e9de32"
+file = "mods/blockui.pw.toml"
+hash = "2195b22648787aac875b1ea60c51cca57c1c0a4db4241ec52cd3ea2abfeaebf4"
+metafile = true
 
 [[files]]
 file = "mods/borninchaos.pw.toml"
@@ -593,8 +594,9 @@ file = "mods/darkloot-forge-1.20.1-1.1.9a.jar"
 hash = "9b4106172b8ae53b5513c7000365c9b45b3b3d9dc241a817169e081c232be56e"
 
 [[files]]
-file = "mods/domum_ornamentum-1.20.1-1.0.303-snapshot-universal.jar"
-hash = "6a8d84f68f37465f4fdc991c34623a6dcc8bb86a1eb6c6c738aacc9eeac9d999"
+file = "mods/domum-ornamentum.pw.toml"
+hash = "09d1ec8d202d90e6146086e107aefcd892f17fc3a4d98311c8b5e54845da4ef7"
+metafile = true
 
 [[files]]
 file = "mods/dungeoncrawl.pw.toml"
@@ -710,8 +712,9 @@ file = "mods/mcui-3.0.0-BETA-forge.jar"
 hash = "d0b6a5e9420cb8b0641d2285590bd7e3e3254c81e8a40139f8f9e917bfc39437"
 
 [[files]]
-file = "mods/minecolonies-1.20.1-1.1.1278-snapshot.jar"
-hash = "12bc17683a1f7abf288520b2b95bc551c66657b16ad91003cda280624fe6977c"
+file = "mods/minecolonies.pw.toml"
+hash = "1a42b2bb060a79cd9392e41da37be0b11ffd1c4be56f64a2ee4c126c5eee9262"
+metafile = true
 
 [[files]]
 file = "mods/minecraft-comes-alive-reborn.pw.toml"
@@ -773,8 +776,9 @@ hash = "0a1893b4abfd0e7243095240b329552c082dd3fa7874b43e9b43c94812875472"
 metafile = true
 
 [[files]]
-file = "mods/structurize-1.20.1-1.0.818.jar"
-hash = "42524cf5ebb2152ee07d412e9c9e10e311fee9768d0dabbaedb093304d7bbb9c"
+file = "mods/structurize.pw.toml"
+hash = "6d97c8536f327bbc23c02fdf331fe6051bb93fea63895cbe7d3d45fafc5eae2f"
+metafile = true
 
 [[files]]
 file = "mods/titanium.pw.toml"

@@ -16,11 +16,13 @@ Revisão de 2026-12-17, feita sobre o Grimal 0.4.1 (64 mods) e a instância "Gri
 
 ## 🟠 Manutenção do repositório
 
-- [ ] **5. Diminuir o tamanho do `.git`, que já tem 441 MB.** Cada versão nova de slu (97 MB) ou MineColonies (74 MB) aumenta esse tamanho.
-  - O packwiz aceita metafiles do CurseForge. Com eles, MineColonies, Structurize, BlockUI e Domum saem do Git.
-  - Antes, confirmar se esses mods permitem distribuição por terceiros.
-- [ ] **6. Checar o index automaticamente no push.** Uma GitHub Action roda o `tools/refresh.py` e falha se o `index.toml` estiver fora de sincronia. Assim um pack com hash errado nunca chega ao Prism.
-- [ ] **7. Rever a versão do MineColonies, fixa no snapshot 1278.** Fazer isso quando o Colony Fixes voltar.
+- [x] **5. Parar de aumentar o `.git`, que já tem 441 MB.** Feito na 0.4.3.
+  - MineColonies, Structurize, BlockUI e Domum viraram metafiles do CurseForge. Os 4 permitem distribuição por terceiros, e o packwiz-installer baixou todos no teste.
+  - `tools/update_curseforge.py` atualiza esses mods para a versão mais nova.
+  - Ainda ficam no Git o slu (97 MB), o castle_in_the_sky, o darkloot e os mods próprios.
+  - Os 441 MB que já estão no histórico só somem reescrevendo o histórico e fazendo force push. Isso ainda não foi feito.
+- [x] **6. ~~Checar o index automaticamente no push~~: descartado, porque não há Actions.** Uma GitHub Action roda o `tools/refresh.py` e falha se o `index.toml` estiver fora de sincronia. Assim um pack com hash errado nunca chega ao Prism.
+- [x] **7. MineColonies sempre na versão mais nova.** O Colony Fixes ficou de lado, então o MineColonies não fica mais preso no 1278. A 0.4.3 já usa o snapshot 1330. Para atualizar de novo, rode `python tools/update_curseforge.py --apply`.
 
 ## 🟡 Desempenho
 
