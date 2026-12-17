@@ -247,15 +247,6 @@ hash = "a66cf92b189e824bfcaec81f464bb6ca3b890705da097d9a00ea5b939b4c8aea"
 preserve = true
 
 [[files]]
-file = "config/just_leveling-client.toml"
-hash = "5b1a1482433f0ed898fa5213e6486852ddbcb51ae9225b6012a9f55151930e3a"
-preserve = true
-
-[[files]]
-file = "config/just_leveling-common.toml"
-hash = "69955fdc4f719f351fd340f74ce38574c615463b41215c87efaf6b7e1f9e0e50"
-
-[[files]]
 file = "config/libraryferret_1.properties"
 hash = "8609bd6dc53a56880cde0615d5b2c101247c37deda63c7f61404e95914c0eb4d"
 
@@ -504,8 +495,8 @@ file = "config/waystones-common.toml"
 hash = "88e50a993e2368fd822d968ed0254eb6afa914cc4dd42747d8817137f6bd3b7b"
 
 [[files]]
-file = "mods/AincradMarket 0.7.0 [1.20.1].jar"
-hash = "9db4a74306475de62c35484aef9aaece7b76f9f4769ce6cd5087bbebc8ef1b55"
+file = "mods/AincradMarket 0.8.0 [1.20.1].jar"
+hash = "b457732038e75f38a29a150b1987341417f966abe99bc576e54840d38c725aa9"
 
 [[files]]
 file = "mods/Epic Arcana 1.0.4 [1.20.1].jar"
@@ -670,11 +661,6 @@ metafile = true
 [[files]]
 file = "mods/journeymap.pw.toml"
 hash = "f88740777228834fdf41bea3fa593e907bfaaf7d6eba838896d166bedf24ffd9"
-metafile = true
-
-[[files]]
-file = "mods/just-leveling.pw.toml"
-hash = "1b16ff9b465c969fa6156d9beba8bba224a577f9c8dbe2c99de4129d7e5b20bf"
 metafile = true
 
 [[files]]

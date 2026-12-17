@@ -41,7 +41,7 @@ Revisão de 2026-12-17, feita sobre o Grimal 0.4.1 (64 mods) e a instância "Gri
 
 ## 🔵 Gameplay e mods próprios
 
-- [ ] **14. Decidir sobre o Just Leveling.** Ele ficou no pack para comparar com a tela de atributos do Aincrad Market. Se o Market ganhou, tirar o Just Leveling acaba com os dois sistemas de atributos rodando ao mesmo tempo. Antes de remover, o Market precisa cobrir as habilidades da [lista abaixo](#habilidades-do-just-leveling-a-cobrir). Hoje faltam 11 e outras 8 existem só de forma parecida. Os requisitos de atributo que o Just Leveling põe nos itens (ex.: "Defense 4, Constitution 4") também somem junto com ele.
+- [x] **14. Just Leveling removido (Grimal 0.5.0).** O Aincrad Market 0.8.0 ganhou 11 Unique Skills novas, uma para cada habilidade que faltava (lista abaixo). As 8 marcadas com 🟡 ficaram com a versão parecida do Market. Os requisitos de atributo que o Just Leveling punha nos itens também saíram; no lugar fica o "Requer:" das armas do Market.
 - [ ] **15. Col nos baús das estruturas.** Hoje as moedas só caem de mobs. Uma loot table do Market poderia colocar moedas nos baús das dungeons.
 - [ ] **16. Modelos do GrimDark como armas de verdade** em um dos mods próprios. Esse é o plano que já estava guardado.
 - [ ] **17. GameTests do Epic Vanguard no modo Col** (com o Market instalado). Hoje nenhum teste cobre isso.
@@ -69,44 +69,44 @@ Legenda: ✅ o Market já tem · 🟡 tem algo parecido, mas diferente · ❌ fa
 
 - ✅ Resistência a knockback → Vitalidade e Guardião
 - ✅ Vida máxima → Vigor
-- ❌ Respirar 1,5× mais tempo debaixo d'água
-- ❌ Projétil de shulker não faz mais levitar
+- ✅ Respirar 1,5× mais tempo debaixo d'água → Fôlego Profundo (FÔL 15, de 1,5× até 3×)
+- ✅ Projétil de shulker não faz mais levitar → Âncora (VIT 15)
 - 🟡 Todo efeito ruim dura 50% menos → Estômago de Ferro só anula Fome e Náusea
 
 ### Destreza
 
 - ✅ Velocidade de movimento → Andarilho
 - ✅ Dano de flechas → Atirador, Tiro na Cabeça, Olho de Águia
-- ❌ Dar dano com arco dá Velocidade II por 3 s
+- ✅ Dar dano com arco dá Velocidade II por 3 s → Ímpeto do Arqueiro (DES 8, de 3 s até 8 s)
 - 🟡 Visão noturna → Visão de Caverna, só no escuro e abaixo do nível do mar
 
 ### Defesa
 
 - ✅ Parte do dano recebido é negada → Pele de Diamante e resistência das árvores
-- ❌ Andar na neve sem afundar
+- ✅ Andar na neve sem afundar → Passo de Neve (VIT 10; também não congela)
 - ✅ Depois de levar dano, o próximo ataque dá +50% por alguns segundos, com recarga → Contra-ataque
 - 🟡 Resistência II permanente e +2 de armadura agachado → Pele de Diamante reduz dano, mas não há bônus ao agachar
 
 ### Agilidade e comércio
 
 - ✅ Velocidade de ataque → Destreza
-- ❌ Distância para acertar um ataque aumentada
+- ✅ Distância para acertar um ataque aumentada → Longo Alcance (DES 22, +0,5 até +2 blocos)
 - ✅ 20% de desconto em todas as compras → Pechincha (no mercado de Col, não com aldeões)
-- ❌ Toda poção que tomar ganha +1 de nível
+- ✅ Toda poção que tomar ganha +1 de nível → Alquimista (INT 20, só poções benéficas bebidas)
 
 ### Ofício
 
 - ✅ Velocidade de quebrar blocos → Ofício, Artesão, Fervor de Minerador
-- ❌ Distância para quebrar um bloco aumentada
-- ❌ Craftar devolve alguns itens (chance de 1/8)
+- ✅ Distância para quebrar um bloco aumentada → Braço Longo (OFI 8, +1 até +3 blocos)
+- ✅ Craftar devolve alguns itens (chance de 1/8) → Mãos Habilidosas (OFI 15, de 12,5% até 25%; só receitas com 2 ou mais ingredientes diferentes, para não duplicar lingote ↔ bloco)
 - 🟡 Quebrar terra tem 1/500 de chance de dar um tesouro → Caçador de Tesouros vale só para minério
 
 ### Magia
 
-- ❌ Poções benéficas duram mais
-- ❌ Teleporte por pérola do ender não dá mais dano
+- ✅ Poções benéficas duram mais → Essência Duradoura (INT 8, +25% até +100%)
+- ✅ Teleporte por pérola do ender não dá mais dano → Passo do Ender (INT 12)
 - ✅ Matar uma entidade dá 1 coração → Coração de Leão (coração de absorção por abate)
-- ❌ Acessar o baú do ender pelo inventário. Ideia: dar ao Cristal de Armazém uma pasta "Baú do Ender", em vez de um atalho separado
+- ✅ Acessar o baú do ender pelo inventário → Bolso do Ender (INT 25): abre com uma tecla, que começa sem atalho (defina em Controles → Aincrad Market)
 
 ### Sorte
 
@@ -114,4 +114,4 @@ Legenda: ✅ o Market já tem · 🟡 tem algo parecido, mas diferente · ❌ fa
 - ✅ Sorte do jogo → Sorte
 - ✅ Chance de 1/10 do mob largar o loot em dobro → Drop da Sorte (um item a mais, não o loot inteiro em dobro)
 
-**Resumo:** 14 ✅, 8 🟡, 11 ❌. As 11 que faltam cabem como novas Unique Skills no Market. Várias são simples: ar debaixo d'água, imunidade à levitação, neve, pérola do ender, duração de poções e alcance.
+**Resumo:** 25 ✅ e 8 🟡. Desde o Market 0.8.0 nenhuma falta, e o Just Leveling saiu do pack.
