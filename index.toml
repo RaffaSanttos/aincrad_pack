@@ -350,10 +350,6 @@ hash = "d289f4c7540e3e24bcf6bbf3f5a2aaaf87ccf58027d2213e40497fc627422068"
 preserve = true
 
 [[files]]
-file = "config/puffish_skills/config.json"
-hash = "548156b84adda7e833d8f8d0cc5dd82dff1ba23a93011c4770ad548f1b9c82b0"
-
-[[files]]
 file = "config/relics.yaml"
 hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
 
@@ -525,8 +521,8 @@ file = "config/waystones-common.toml"
 hash = "88e50a993e2368fd822d968ed0254eb6afa914cc4dd42747d8817137f6bd3b7b"
 
 [[files]]
-file = "mods/AincradMarket 0.1.0 [1.20.1].jar"
-hash = "64c8648beee526d5754f0dd251abf633bd024fbb47bb3fbad370948d718dc33d"
+file = "mods/AincradMarket 0.6.0 [1.20.1].jar"
+hash = "8e62db8786421cc84ff42af8713fb6deba295e15652b60efa039770ac8956215"
 
 [[files]]
 file = "mods/Epic Arcana 1.0.4 [1.20.1].jar"
@@ -572,12 +568,14 @@ hash = "df483e17ebd5826874a9fb2def9bd328bb000e803b76a2610e9c373b2aa9eaff"
 metafile = true
 
 [[files]]
-file = "mods/balm-forge-1.20.1-7.3.42.jar"
-hash = "1abe13b5de575af91ebc073b19e4e2cfedbe795b15f406e9516ed52cbd2de3a6"
+file = "mods/balm.pw.toml"
+hash = "12c4913f51659fc1c0978004f411d9d9b878f589367e4fbe17ca5da60acbbce8"
+metafile = true
 
 [[files]]
-file = "mods/bettervillage-forge-1.20.1-3.3.1-all.jar"
-hash = "9e8b26db627f1eaa6f4daa3a771c5ac844ec29249bc251273df394736451d3f2"
+file = "mods/better-village.pw.toml"
+hash = "0484b975d66fd7f59e0533191ff46fbb1a44df12263591ce3dadbb3b87f3d527"
+metafile = true
 
 [[files]]
 file = "mods/blockui-1.20.1-1.0.194-snapshot.jar"
@@ -661,8 +659,9 @@ hash = "9b05d7e7b0656cb566ee148ed77de8c23d9a1f93d9adf2c63813172d2e2f6719"
 metafile = true
 
 [[files]]
-file = "mods/geckolib-forge-1.20.1-4.8.4.jar"
-hash = "c04abba4fd354dd8c0e8a732f1f05f4dca893d2e1d962b2ab128bbd411478747"
+file = "mods/geckolib.pw.toml"
+hash = "7ffae05c3b8101588b231db8116c34b36a77a0c6e6d7e6af867ae1c5b47e4d10"
+metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -680,8 +679,9 @@ hash = "3ef705a0036494a7bca11adfb810db9016e9d607d7578dbd2460fdaa664710cd"
 metafile = true
 
 [[files]]
-file = "mods/journeymap-1.20-5.9.8-forge.jar"
-hash = "61c20abc6674385162a3ff3f89c01c46240ba1ca8b05712c35277e5c9169a86d"
+file = "mods/journeymap.pw.toml"
+hash = "f88740777228834fdf41bea3fa593e907bfaaf7d6eba838896d166bedf24ffd9"
+metafile = true
 
 [[files]]
 file = "mods/just-leveling.pw.toml"
@@ -720,7 +720,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcui-3.0.0-BETA-forge.jar"
-hash = "0d7017b7b33fa98335f5c7a8ec85cd0e05c243eb7de8d8caff09954bf00dda1a"
+hash = "082f4777dd8132bd1915fbc9f487bec046d2b1247d3bb559856adc67a9dd2dd2"
 
 [[files]]
 file = "mods/minecolonies-1.20.1-1.1.1278-snapshot.jar"
@@ -772,22 +772,12 @@ hash = "7a0157a0573a4aec1509b53eff1caadda16cf8d56206a40efb91524710f7405b"
 metafile = true
 
 [[files]]
-file = "mods/skills.pw.toml"
-hash = "506cdf07925a5232cfe1eeb57653ce3d3659e77f0357a87a98011ca980bd07e2"
-metafile = true
-
-[[files]]
 file = "mods/slu_9990.3.1.20.1-remade.jar"
 hash = "1fdc8ff5816fd07d2021ab36ae4190ef27aff75efc3cb3c00317d3e9f423470b"
 
 [[files]]
 file = "mods/sohatuys-medieval-structures.pw.toml"
 hash = "f704a5c8f7e81af62d3ce6e679b34e1c894edd2b8f27c3156a70cfd711b6d288"
-metafile = true
-
-[[files]]
-file = "mods/stronger-skill-tree-for-pufferfishs-skills.pw.toml"
-hash = "3264e636c3d80f6bc3a631b192b3c4d7803a972e551afdc4a1e30e65b255773c"
 metafile = true
 
 [[files]]
@@ -820,8 +810,9 @@ hash = "8901a94a059fbcc407116d22da7c7364ddbc02f72ce6535326d22176cd4c8161"
 metafile = true
 
 [[files]]
-file = "mods/waystones-forge-1.20.1-14.1.20.jar"
-hash = "5ecc6535596b5954f6293224be6b35805c64f4d4aedc2b9e32d9508dd529cabd"
+file = "mods/waystones.pw.toml"
+hash = "ff646e2f218fe9b5094b835855949b70f3f528f0d12ce2401455f60ee9017dbb"
+metafile = true
 
 [[files]]
 file = "mods/weapons-of-miracles.pw.toml"

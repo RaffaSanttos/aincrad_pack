@@ -1,0 +1,13 @@
+name = "JourneyMap"
+filename = "journeymap-1.20-5.9.8-forge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/lfHFW1mp/versions/ouWjawqz/journeymap-1.20-5.9.8-forge.jar"
+hash-format = "sha512"
+hash = "bc185832927f24afa3977115bccf2c9ccaf4bfe197a5b7f6e3a68234b1db728a3d821d16bfb170a8ae240e9afb359ce4ae027687f0b7a44f5f6d7b8fe58f4d3e"
+
+[update]
+[update.modrinth]
+mod-id = "lfHFW1mp"
+version = "ouWjawqz"

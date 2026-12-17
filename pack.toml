@@ -1,12 +1,12 @@
-name = "Aincrad"
+name = "Grimal"
 author = "raffasanttos"
-version = "0.2.0"
+version = "0.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "0050a854ee9ac85b99af6d3f54d99c28016733b2177f1e0a8db698ea2428eeee"
+hash = "70ff029d46e307cbcceb935752f2339668df4d10213c60a2fe1f418b0024cd22"
 
 [versions]
 forge = "47.4.28"
