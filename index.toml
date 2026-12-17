@@ -495,8 +495,8 @@ file = "config/waystones-common.toml"
 hash = "88e50a993e2368fd822d968ed0254eb6afa914cc4dd42747d8817137f6bd3b7b"
 
 [[files]]
-file = "mods/AincradMarket 0.8.3 [1.20.1].jar"
-hash = "cf89f022803d88756e953c3d08e4867c361e23888eb76dc1ee846eb7f6c6a689"
+file = "mods/AincradMarket 0.8.4 [1.20.1].jar"
+hash = "ca38c0eb00d2df6a957291beb6773d1d31fb9494e3926053c6e6c48ef5609591"
 
 [[files]]
 file = "mods/Epic Arcana 1.0.4 [1.20.1].jar"
@@ -695,7 +695,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcui-3.0.0-BETA-forge.jar"
-hash = "c366599bbd5f24244d920677afa761676be988017ee85600e1553ac21398a3e5"
+hash = "e4e70c2b57c29bfe24f3db2aa2a53cf2a5a287409143b3915ed22b2576b0cdc1"
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
