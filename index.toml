@@ -495,8 +495,8 @@ file = "config/waystones-common.toml"
 hash = "88e50a993e2368fd822d968ed0254eb6afa914cc4dd42747d8817137f6bd3b7b"
 
 [[files]]
-file = "mods/AincradMarket 0.8.2 [1.20.1].jar"
-hash = "06c05a96d6d3261b0047ba959d4a3dde14681402b63c7dd4e08be49c4a84d436"
+file = "mods/AincradMarket 0.8.3 [1.20.1].jar"
+hash = "cf89f022803d88756e953c3d08e4867c361e23888eb76dc1ee846eb7f6c6a689"
 
 [[files]]
 file = "mods/Epic Arcana 1.0.4 [1.20.1].jar"
