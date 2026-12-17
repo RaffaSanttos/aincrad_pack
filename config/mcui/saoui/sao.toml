@@ -1,0 +1,11 @@
+
+[hud]
+	#Whether to remove HP & XP from showing on the HUD
+	remove_hpxp = "false"
+	#Whether to show a vertical hotbar (true = vertical, false = horizontal)
+	vertical_hotbar = "true"
+	#Offset on the X axis for the health bar
+	health_offset_x = "2.0"
+	#Offset on the y axis for the health bar
+	health_offset_y = "2.0"
+

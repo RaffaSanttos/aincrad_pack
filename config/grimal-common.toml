@@ -1,0 +1,137 @@
+
+[Configuracoes_do_Martelo]
+	#Maximum durability of the Crushing Hammer
+	#Durabilidade máxima do Martelo de Trituração
+	#Range: 1 ~ 32767
+	hammerDurability = 64
+
+[Configuracoes_de_Mana_Geral]
+	#Starting maximum mana of the player
+	#Mana máxima inicial do jogador
+	#Range: 1 ~ 10000
+	baseMaxMana = 100
+	#Mana that must be spent to increase maximum mana
+	#Quantidade de mana gasta necessária para aumentar a mana máxima
+	#Range: 1 ~ 10000
+	manaSpentToIncrease = 100
+	#Maximum mana gained each time the spending goal is reached
+	#Pontos de mana máxima obtidos ao atingir o gasto necessário
+	#Range: 0 ~ 100
+	manaMaxGainPerIncrease = 1
+	#Mana restored per regeneration cycle
+	#Pontos de mana recuperados por ciclo de regeneração
+	#Range: 0 ~ 10000
+	manaRegenBase = 2
+	#Mana that must be spent to earn a regeneration bonus (0 to disable)
+	#Quantidade de mana gasta necessária para ganhar um bônus de regeneração (0 para desativar)
+	#Range: 0 ~ 100000
+	manaSpentPerRegenBonus = 300
+	#Regeneration points gained at each spending threshold
+	#Quantos pontos de regeneração são ganhos a cada limite de mana gasta
+	#Range: 0 ~ 100
+	manaRegenBonusAmount = 1
+	#Interval in ticks between mana regeneration cycles (200 = 10s)
+	#Intervalo (em ticks) entre ciclos de regeneração de mana (200 = 10s)
+	#Range: 1 ~ 72000
+	manaRegenTicks = 200
+	#Percentage of maximum mana restored by sleeping
+	#Porcentagem da mana máxima recuperada ao dormir
+	#Range: 0 ~ 100
+	manaSleepRecoveryPercent = 40
+	#Duration in ticks of Magical Exhaustion when mana hits zero (200 = 10s)
+	#Duração (em ticks) da Exaustão Mágica ao zerar a mana (200 = 10s)
+	#Range: 0 ~ 72000
+	manaFatigueDurationTicks = 200
+
+[Custos_de_Mana_dos_Circulos_de_Solo]
+	#Mana drained per second by the Healing Aura circle
+	#Consumo de mana por segundo do círculo de Aura de Cura
+	#Range: 0 ~ 1000
+	manaDrainHealAura = 2
+	#Mana drained per second by the Iron Shield circle
+	#Consumo de mana por segundo do círculo de Escudo de Ferro
+	#Range: 0 ~ 1000
+	manaDrainIronShield = 2
+	#Mana drained per second by the Mana Burst circle
+	#Consumo de mana por segundo do círculo de Surto de Mana
+	#Range: 0 ~ 1000
+	manaDrainManaBurst = 2
+	#Mana drained per second by the Alert circle
+	#Consumo de mana por segundo do círculo de Alerta
+	#Range: 0 ~ 1000
+	manaDrainAlertBarrier = 2
+	#Mana drained per second by the Teleport Barrier circle
+	#Consumo de mana por segundo do círculo de Barreira de Teleporte
+	#Range: 0 ~ 1000
+	manaDrainTeleportBarrier = 2
+	#Mana drained per second by the Life Drain circle (0 = free)
+	#Consumo de mana por segundo do círculo de Drenagem Vital (0 = de graça)
+	#Range: 0 ~ 1000
+	manaDrainLifeDrain = 5
+
+[Configuracoes_da_Adaga_de_Sangue]
+	#Self-inflicted damage (in half-hearts) when using the dagger
+	#Dano auto-infligido (em meios-corações) ao usar a adaga
+	#Range: 1 ~ 20
+	daggerSelfDamage = 2
+	#Duration of the Bleeding effect (in ticks: 20 ticks = 1 second)
+	#Duração do efeito Sangrando (em ticks: 20 ticks = 1 segundo)
+	#Range: 20 ~ 72000
+	daggerBleedingDuration = 300
+	#Duration of Bleeding when taking damage (in ticks: 20 ticks = 1 second, 0 to disable)
+	#Duração do efeito Sangrando ao sofrer dano (em ticks: 20 ticks = 1 segundo, 0 para desativar)
+	#Range: 0 ~ 72000
+	bleedingDurationOnDamage = 300
+
+[Configuracoes_de_Custos_de_Pergaminho]
+	#Mana cost of the Iron Shield scroll
+	#Custo de mana do pergaminho de Escudo de Ferro
+	#Range: 0 ~ 10000
+	shieldScrollManaCost = 60
+	#Mana cost of the Healing scroll
+	#Custo de mana do pergaminho de Cura
+	#Range: 0 ~ 10000
+	healScrollManaCost = 500
+	#Mana cost of the Alert scroll
+	#Custo de mana do pergaminho de Alarme
+	#Range: 0 ~ 10000
+	alertScrollManaCost = 40
+	#Installation cost of the Life Drain scroll
+	#Custo de instalação do pergaminho de Drenagem Vital
+	#Range: 0 ~ 10000
+	lifeDrainInstallCost = 60
+	#Installation cost of the Teleport Barrier scroll
+	#Custo de instalação do pergaminho de Barreira de Teleporte
+	#Range: 0 ~ 10000
+	teleportBarrierInstallCost = 100
+	#Mana restored by the Mana Burst scroll
+	#Quantidade de mana recuperada pelo pergaminho de Surto de Mana
+	#Range: 0 ~ 10000
+	manaScrollRecovery = 100
+	#Mana cost of the Projection scroll
+	#Custo de mana do pergaminho de Projeção
+	#Range: 0 ~ 10000
+	projectionScrollManaCost = 1000
+
+[Configuracoes_das_Magias_e_Barreiras]
+	#Radius of the drain barrier
+	#Raio de ação da barreira de drenagem
+	#Range: 1.0 ~ 100.0
+	drainBarrierRadius = 10.0
+	#Damage dealt per tick to monsters inside the drain barrier
+	#Dano causado por tick a monstros dentro da barreira de drenagem
+	#Range: 0.1 ~ 100.0
+	drainBarrierDamage = 2.0
+	#Detection radius of the mob teleport barrier
+	#Raio de detecção da barreira de teleporte de mobs
+	#Range: 1.0 ~ 100.0
+	teleportBarrierRadius = 10.0
+	#Radial distance monsters are teleported to (must be larger than the radius to repel them)
+	#Distância radial para onde os monstros são teleportados (deve ser maior que o raio para repelir)
+	#Range: 1.0 ~ 100.0
+	teleportBarrierPushDistance = 11.5
+	#Detection radius of the alert barrier
+	#Raio de detecção da barreira de alerta
+	#Range: 1.0 ~ 100.0
+	alertBarrierRadius = 6.0
+

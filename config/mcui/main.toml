@@ -1,0 +1,93 @@
+
+[ui]
+	ui_only = "false"
+	default_inventory = "false"
+	default_death_screen = "false"
+	default_debug = "false"
+	always_show = "true"
+	logout = "true"
+	gui_pause = "false"
+	ui_movement = "false"
+	sao_title_screen = "true"
+	sao_world_screens = "true"
+
+[theme]
+	vanilla_ui = "false"
+
+[health_options]
+	smooth_health = "true"
+	remove_hpxp = "false"
+	alt_absorb_pos = "false"
+	enemy_onscreen_health = "true"
+	hide_offline_party = "false"
+
+[entity_health_bars]
+	innocent_health = "true"
+	violent_health = "true"
+	killer_health = "true"
+	boss_health = "true"
+	creative_health = "true"
+	op_health = "true"
+	invalid_health = "true"
+	dev_health = "true"
+
+[entity_crystals]
+	innocent_crystal = "true"
+	violent_crystal = "true"
+	killer_crystal = "true"
+	boss_crystal = "true"
+	creative_crystal = "true"
+	op_crystal = "true"
+	invalid_crystal = "true"
+	dev_crystal = "true"
+
+[hotbar_options]
+	default_hotbar = "false"
+	hor_hotbar = "false"
+	ver_hotbar = "true"
+
+[effects]
+	spinning_crystals = "true"
+	particles = "true"
+	sound_effects = "true"
+	mouse_over_effect = "true"
+	death_shatter = "true"
+	hide_corpse = "true"
+
+[misc]
+	aggro_system = "true"
+	mount_stat_view = "true"
+	custom_font = "false"
+	text_shadow = "true"
+
+[render_system]
+	render_crosshairs = "true"
+	render_armor = "true"
+	render_hotbar = "true"
+	render_air = "true"
+	render_potion_icons = "true"
+	render_health = "true"
+	render_food = "true"
+	render_experience = "true"
+	render_jumpbar = "true"
+	render_healthmount = "true"
+
+[general]
+	last_update = "nothing"
+	ignore_update = "true"
+	debug = "false"
+	#Amount of fake party members, 0 to disable.
+	debug_fake_pt = "0"
+	#Screen theme selection. If invalid or unavailable, this will default to built-in themes
+	screen_settings = "{\"mcui:settings\":\"mcui:hex2\",\"mcui:hud\":\"saoui:sao\"}"
+
+[aincrad]
+	notifications_on = "true"
+	notify_pickup = "true"
+	notify_craft = "true"
+	notify_level = "true"
+	notify_col = "true"
+	market_balance = "true"
+	equipment_hud = "true"
+	vanguard_party = "true"
+

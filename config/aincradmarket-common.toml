@@ -1,0 +1,78 @@
+
+[prices]
+	#Preço de compra = valor x este número
+	#Range: 0.01 ~ 100.0
+	buyMultiplier = 1.0
+	#Preço de venda = valor x este número. Mantenha menor que o de compra, ou vira lucro infinito
+	#Range: 0.0 ~ 100.0
+	sellMultiplier = 0.9
+	#Nível de jogador exigido para COMPRAR, por faixa de valor: "valorMáximo=nível".
+	#Itens acima da última faixa usam o nível dela. Vender não tem trava.
+	levelBands = ["2048=0", "8192=10", "32768=20", "131072=30", "9223372036854775807=40"]
+
+[values]
+	#Usar também tipos de receita próprios de outros mods (máquinas etc.).
+	#Desligado por padrão: algumas máquinas gastam energia ou fluido que a receita não mostra, e o item sairia barato demais.
+	moddedRecipeTypes = false
+	#Bônus por encantamento, como no ProjectE: este número ÷ peso da raridade × nível.
+	#Raridade: comum 10, incomum 5, rara 2, muito rara 1. Ex.: Afiação V = 5000/10×5 = 2.500. Maldições não valem nada.
+	#Range: 0 ~ 9223372036854775
+	enchantmentBonus = 5000
+	#Bônus pela raridade do Apotheosis (itens com afixos e gemas): "raridade=valor".
+	#Gemas encaixadas também contam.
+	rarityBonus = ["common=256", "uncommon=1024", "rare=4096", "epic=16384", "mythic=65536", "ancient=262144"]
+
+[repair]
+	#Conserto = valor do item × parte gasta × este número. 1.0 = o mesmo que o item perdeu de valor
+	#Range: 0.0 ~ 100.0
+	repairMultiplier = 1.0
+	#Qualquer atendente conserta. Desligado: só armeiro, ferreiro de armas e ferramenteiro
+	anyClerkRepairs = false
+
+[projecte]
+	#Permite /market convertemc: transforma o EMC guardado no ProjectE em Col, uma vez por jogador
+	emcConversion = true
+	#Col por 1 EMC (a escala é a mesma, então 1.0)
+	#Range: 0.0 ~ 1000.0
+	emcRate = 1.0
+
+[merchant]
+	#O mercador ambulante do Minecraft também vende itens raros em Col (clique; agachado abre as trocas normais)
+	enabled = true
+	#Chance de um mercador ambulante novo trazer ofertas em Col
+	#Range: 0.0 ~ 1.0
+	chance = 1.0
+	#Quantas ofertas ele traz
+	#Range: 1 ~ 12
+	offers = 5
+	#Valor mínimo dos itens oferecidos
+	#Range: 1 ~ 9223372036854775807
+	minValue = 512
+	#Valor máximo dos itens oferecidos
+	#Range: 1 ~ 9223372036854775807
+	maxValue = 65536
+	#Desconto mínimo (0.2 = 20%)
+	#Range: 0.0 ~ 0.95
+	minDiscount = 0.2
+	#Desconto máximo
+	#Range: 0.0 ~ 0.95
+	maxDiscount = 0.4
+
+[vanguard]
+	#Epic Vanguard: o que faltar de moedas para recrutar pode ser pago em Col (valor da moeda no mercado)
+	payRecruitWithCol = true
+
+[storage]
+	#Máximo de blocos ligados ao Cristal de Armazém, por jogador e por dimensão
+	#Range: > 1
+	maxLinks = 100000
+	#Máximo de blocos ligados de uma vez num clique (parede de gavetas encostadas)
+	#Range: 1 ~ 100000
+	groupLimit = 4096
+	#Carregar na hora os chunks dos baús ligados que estão longe (necessário para funcionar de qualquer lugar)
+	loadChunks = true
+
+[client]
+	#Mostrar o valor em Col no tooltip dos itens
+	showTooltip = true
+

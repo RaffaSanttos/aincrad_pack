@@ -1,0 +1,9 @@
+[
+  {"version":1},
+  {"type":"item_stack","value":"{Count:1b,id:\"projecte:philosophers_stone\",tag:{}}"},
+  {"type":"recipe","value":"minecraft:crafting#projecte:transmutation_table#item_stack\u0026projecte:transmutation_table"},
+  {"type":"item_stack","value":"{Count:1b,id:\"usefulbackpacks:backpack_small\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecolonies:blockhutlumberjack\"}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"epicfight:stone_greatsword\",tag:{Damage:0}}"},
+  {"type":"item_stack","value":"{Count:1b,id:\"minecolonies:blockhuttownhall\"}"}
+]

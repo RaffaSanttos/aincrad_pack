@@ -1,0 +1,13 @@
+name = "MCA: Quests"
+filename = "mcaquests-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/7Cq2Y0Rq/versions/Oq978wYH/mcaquests-1.4.2.jar"
+hash-format = "sha512"
+hash = "0afad33a04ba7983560b48234fb77231b44036da3dcac0e445110a95c6af9c55b52f6954b3c8cb669adba4bce1c43e9e39ca56b5f8057c5027e841ddc3eecb81"
+
+[update]
+[update.modrinth]
+mod-id = "7Cq2Y0Rq"
+version = "Oq978wYH"

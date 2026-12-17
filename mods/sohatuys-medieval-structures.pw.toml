@@ -1,0 +1,13 @@
+name = "Sohatuy's Medieval Structures"
+filename = "morevillagers-forge-1.20.1-5.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/fr53Fo1t/versions/ETlpEp9Z/morevillagers-forge-1.20.1-5.0.0.jar"
+hash-format = "sha512"
+hash = "181b3c4337f16f2d8f44f263bdc2daf55a0c0058750c03bd65a8a146febefda163c532ea9ba68a2e60ab61e0eaa9bc75385c6bbbbf080ab4f9799d9a295d3e24"
+
+[update]
+[update.modrinth]
+mod-id = "fr53Fo1t"
+version = "ETlpEp9Z"

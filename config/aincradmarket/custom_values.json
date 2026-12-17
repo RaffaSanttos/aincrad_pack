@@ -1,0 +1,241 @@
+{
+  "comment": "Valores definidos à mão (/market setvalue). 0 \u003d fora do mercado. Mesmo formato do custom_emc.json do ProjectE.",
+  "entries": [
+    {
+      "item": "slu:blasphemy_shard",
+      "value": 400
+    },
+    {
+      "item": "slu:broken_cross",
+      "value": 400
+    },
+    {
+      "item": "slu:broken_sword",
+      "value": 400
+    },
+    {
+      "item": "slu:charred_silver_shard",
+      "value": 400
+    },
+    {
+      "item": "slu:cloth_piece",
+      "value": 400
+    },
+    {
+      "item": "grimal:coal_powder",
+      "value": 128
+    },
+    {
+      "item": "minecraft:cobblestone_slab",
+      "value": 1
+    },
+    {
+      "item": "grimal:copper_powder",
+      "value": 128
+    },
+    {
+      "item": "born_in_chaos_v1:corpse_maggot",
+      "value": 40
+    },
+    {
+      "item": "slu:corrupt_soul",
+      "value": 400
+    },
+    {
+      "item": "slu:crucible_token",
+      "value": 400
+    },
+    {
+      "item": "slu:dark_blood",
+      "value": 400
+    },
+    {
+      "item": "born_in_chaos_v1:dark_rod",
+      "value": 300
+    },
+    {
+      "item": "grimal:diamond_powder",
+      "value": 8192
+    },
+    {
+      "item": "grimal:emerald_powder",
+      "value": 16184
+    },
+    {
+      "item": "grimal:ender_eye_catalyst",
+      "value": 1792
+    },
+    {
+      "item": "grimal:ender_pearl_catalyst",
+      "value": 1024
+    },
+    {
+      "item": "born_in_chaos_v1:ethereal_spirit",
+      "value": 200
+    },
+    {
+      "item": "slu:fallen_kingdom_ring",
+      "value": 400
+    },
+    {
+      "item": "slu:flame_shard",
+      "value": 400
+    },
+    {
+      "item": "born_in_chaos_v1:fused_bone",
+      "value": 150
+    },
+    {
+      "item": "slu:giant_fang",
+      "value": 400
+    },
+    {
+      "item": "slu:giant_soul",
+      "value": 600
+    },
+    {
+      "item": "minecraft:glass_pane",
+      "value": 1
+    },
+    {
+      "item": "slu:godrick_knight_token",
+      "value": 400
+    },
+    {
+      "item": "slu:godrick_soldier_token",
+      "value": 400
+    },
+    {
+      "item": "slu:golden_sculpt",
+      "value": 400
+    },
+    {
+      "item": "slu:healingstone",
+      "value": 400
+    },
+    {
+      "item": "slu:hollow_soul",
+      "value": 100
+    },
+    {
+      "item": "slu:humanity",
+      "value": 400
+    },
+    {
+      "item": "slu:inherited_flame",
+      "value": 400
+    },
+    {
+      "item": "grimal:iron_powder",
+      "value": 256
+    },
+    {
+      "item": "slu:knight_soul",
+      "value": 300
+    },
+    {
+      "item": "grimal:lapis_powder",
+      "value": 864
+    },
+    {
+      "item": "slu:magma_shard",
+      "value": 400
+    },
+    {
+      "item": "slu:metal_shard",
+      "value": 400
+    },
+    {
+      "item": "slu:metal_shard_2",
+      "value": 400
+    },
+    {
+      "item": "slu:metal_shard_3",
+      "value": 400
+    },
+    {
+      "item": "slu:metal_shard_4",
+      "value": 400
+    },
+    {
+      "item": "slu:metal_shard_5",
+      "value": 400
+    },
+    {
+      "item": "born_in_chaos_v1:monster_flesh",
+      "value": 400
+    },
+    {
+      "item": "slu:nightmare_shard",
+      "value": 400
+    },
+    {
+      "item": "grimal:quartz_powder",
+      "value": 256
+    },
+    {
+      "item": "slu:repairstone",
+      "value": 100
+    },
+    {
+      "item": "slu:rock_token",
+      "value": 400
+    },
+    {
+      "item": "slu:rotten_eye",
+      "value": 400
+    },
+    {
+      "item": "born_in_chaos_v1:rotten_fish",
+      "value": 400
+    },
+    {
+      "item": "slu:rusty_steel_shard",
+      "value": 400
+    },
+    {
+      "item": "slu:sacred_relic",
+      "value": 400
+    },
+    {
+      "item": "slu:samurai_token",
+      "value": 400
+    },
+    {
+      "item": "slu:shadow_shard",
+      "value": 400
+    },
+    {
+      "item": "born_in_chaos_v1:shattered_skull",
+      "value": 100
+    },
+    {
+      "item": "slu:smile_sticker",
+      "value": 400
+    },
+    {
+      "item": "slu:spellstone",
+      "value": 400
+    },
+    {
+      "item": "born_in_chaos_v1:spiritual_dust",
+      "value": 200
+    },
+    {
+      "item": "slu:sunfire_shard",
+      "value": 400
+    },
+    {
+      "item": "slu:tower_flag",
+      "value": 400
+    },
+    {
+      "item": "projecte:transmutation_tablet",
+      "value": 128
+    },
+    {
+      "item": "slu:wither_shard",
+      "value": 400
+    }
+  ]
+}

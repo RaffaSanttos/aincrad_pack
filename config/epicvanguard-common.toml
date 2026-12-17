@@ -1,0 +1,138 @@
+
+#Recruiting and progression
+[progression]
+	#Multiplier for the coin cost to recruit a mercenary (1.0 = 20-30 / 40-50 / 60-80 coins by gear tier).
+	#Range: 0.0 ~ 10.0
+	recruitCostMultiplier = 1.0
+	#Multiplier for the XP companions get from kills and assists.
+	#Range: 0.0 ~ 10.0
+	xpMultiplier = 1.0
+	#When the owner kills a monster, own companions within this many blocks share the XP.
+	#Range: 0 ~ 128
+	playerKillXpRadius = 24
+	#Cooldown of the war cry, in seconds.
+	#Range: 1 ~ 3600
+	warcryCooldownSeconds = 50
+
+#Vanguard Point
+[vanguardPoint]
+	#How long a posted contract lasts, in in-game days (1 day = 20 minutes). Applies to new contracts.
+	#Range: 1 ~ 100
+	contractDays = 7
+	#Gold coins needed to post a contract.
+	#Range: 1 ~ 64
+	contractCoins = 20
+
+#Companions
+[companions]
+	#Companions slowly regenerate health out of combat. Off by default: they heal with food, potions and campfires.
+	naturalRegen = false
+	#Ticks between each point of natural regeneration (20 = 1 second).
+	#Range: 5 ~ 1200
+	regenIntervalTicks = 60
+
+#Combat
+[combat]
+	#Chance (0-1) that a companion with a shield parries a hit from an entity.
+	#Range: 0.0 ~ 1.0
+	shieldBlockChance = 0.7
+	#Damage reduction when the shield parries (0.8 = 80%).
+	#Range: 0.0 ~ 1.0
+	shieldBlockReduction = 0.8
+	#Chance (0-1) that a Duelist dodges a hit completely.
+	#Range: 0.0 ~ 1.0
+	duelistDodgeChance = 0.18
+
+#Ranged combat (bows and crossbows)
+[ranged]
+	#Companions with a bow or crossbow in the main hand and arrows in the backpack fight at range.
+	enableRangedCombat = true
+	#Companions do not need arrows in the backpack.
+	infiniteArrows = false
+	#Multiplier for arrow damage shot by companions.
+	#Range: 0.0 ~ 10.0
+	rangedDamageMultiplier = 1.0
+
+#Equipment durability
+[equipment]
+	#Armor, weapons and shields of companions lose durability.
+	equipmentWear = true
+	#Multiplier for durability loss (1.0 = same as a player).
+	#Range: 0.0 ~ 10.0
+	wearMultiplier = 1.0
+	#Tell the owner when a companion's item breaks or is swapped.
+	warnOnBreak = true
+	#Warn the owner once when an equipped item drops below this fraction of durability (0 = off).
+	#Range: 0.0 ~ 0.5
+	lowDurabilityWarning = 0.1
+	#Resting companions (sitting at a campfire or tavern, or in Guard stance out of combat) repair their gear with materials from the backpack.
+	fieldRepair = true
+	#When an item breaks, equip a replacement from the backpack.
+	autoSwapBroken = true
+
+#Specializations
+[specializations]
+	#Standard-bearer aura radius in blocks.
+	#Range: 2 ~ 32
+	bannerAuraRadius = 8
+	#Berserker: chance of a critical hit (0.20 = 20%). Skill tree texts show the default values.
+	#Range: 0.0 ~ 1.0
+	berserkerCritChance = 0.2
+	#Berserker: damage multiplier of a critical hit.
+	#Range: 1.0 ~ 5.0
+	berserkerCritMultiplier = 1.5
+	#Berserker: Blood Rage starts below this fraction of max health (0.40 = 40%).
+	#Range: 0.0 ~ 1.0
+	berserkerRageThreshold = 0.4
+	#Berserker: extra damage during Blood Rage (0.20 = +20%).
+	#Range: 0.0 ~ 5.0
+	berserkerRageBonus = 0.2
+	#Guardian: chance that a monster hitting the owner switches to the Guardian (0.70 = 70%).
+	#Range: 0.0 ~ 1.0
+	guardianTauntChance = 0.7
+
+#Mounts
+[mounts]
+	#Companions in Follow stance mount the owner's tamed, saddled horses when the owner rides.
+	enableMounts = true
+	#How far a companion looks for a free horse.
+	#Range: 4 ~ 48
+	mountSearchRadius = 16
+
+#World generation
+[spawning]
+	#Pillager outposts get a caged prisoner warrior.
+	outpostPrisoners = true
+	#Warrior houses get a mercenary.
+	warriorHouseSpawns = true
+
+#Follow stance
+[follow]
+	#Blocks behind the owner, out of combat, before a following companion teleports.
+	#Range: 4.0 ~ 64.0
+	followTeleportDistance = 13.0
+	#Blocks from the owner at which a companion teleports even while fighting.
+	#Must be bigger than followTeleportDistance.
+	#Range: 8.0 ~ 128.0
+	combatLeashDistance = 32.0
+	#Ticks (20 = 1 second) the companion has to stay behind before teleporting.
+	#Range: 0 ~ 1200
+	followTeleportDelayTicks = 40
+
+#Companion registry (save file)
+[registry]
+	#In-game days the registry remembers dead and dismissed companions, so old copies in
+	#unloaded chunks are removed when those chunks load. Lower values keep the save smaller;
+	#an old copy found after this is no longer recognized.
+	#Range: 1 ~ 10000
+	registryMemoryDays = 100
+
+#Guard stance
+[guard]
+	#Blocks from the guard post within which a melee companion on Guard attacks monsters.
+	#Range: 4.0 ~ 32.0
+	guardMeleeRadius = 16.0
+	#Same, for companions fighting with a bow or crossbow.
+	#Range: 4.0 ~ 32.0
+	guardRangedRadius = 24.0
+

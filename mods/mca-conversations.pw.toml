@@ -1,0 +1,13 @@
+name = "MCA: Conversations"
+filename = "mcaconversations-1.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8o1RfsQ2/versions/SAA2H1iC/mcaconversations-1.4.4.jar"
+hash-format = "sha512"
+hash = "8f50612c920dbe00cff8dff44aa2ed59996cb4d264ad0469c4ddbd19e48c2370f62e2ce98aaa12ca2b603edb8702dd18b13b61239c7e9b7fb1c2e22d144570e2"
+
+[update]
+[update.modrinth]
+mod-id = "8o1RfsQ2"
+version = "SAA2H1iC"

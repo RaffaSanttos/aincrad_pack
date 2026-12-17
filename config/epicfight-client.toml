@@ -1,0 +1,88 @@
+#Login information for epic fight patron server. Do not change these values manually
+access_token = ""
+refresh_token = ""
+#Allowed Values: NULL, DISCORD, PATREON
+provider = "NULL"
+
+[ingame]
+	#Range: 1 ~ 10
+	long_press_count = 2
+	#Range: 0 ~ 30
+	max_hit_projectiles = 30
+	#Allowed Values: NONE, HURT, TARGET, TARGET_AND_HURT
+	health_bar_show_option = "HURT"
+	show_target_indicator = true
+	camera_auto_switch = false
+	blood_effects = true
+	show_epicfight_attributes = true
+	first_person_model = true
+	#Range: 0.0 ~ 1.0
+	target_outline_color = 0.0
+	#Allowed Values: NONE, CROSSHAIR, HIGHLIGHT, CROSSHAIR_AND_HIGHLIGHT
+	mine_block_guide_option = "CROSSHAIR"
+	enable_target_entity_guide = true
+	ground_slams = true
+	enable_player_vanilla_model = true
+	enable_cosmetics = true
+	use_compute_shader = false
+	enable_pov_action = true
+	#Allowed Values: NONE, INTERACTION, ITEM_USE, INTERACTION_AND_ITEMUSE
+	key_conflict_resolve_scope = "INTERACTION"
+	#Allowed Values: ADAPTIVE, SWITCH_MODE
+	preference_work = "ADAPTIVE"
+	#Defines how the camera toggles perspectives.
+	#
+	#    1. Vanilla (Default)
+	#       Uses Minecraft's default behavior.
+	#       Cycles through all available perspectives.
+	#
+	#    2. Skip Third-Person Front Perspective
+	#       Skips only the front view when toggling.
+	#       Other perspectives remain available.
+	#
+	#Allowed Values: VANILLA, SKIP_THIRD_PERSON_FRONT
+	camera_perspective_toggle_mode = "VANILLA"
+	combat_preferred_items = ["epicfight:golden_tachi", "slu:steel_katana", "slu:divine_spear", "slu:basic_master_katana", "slu:elderwood_jingubang", "slu:legendary_prestige_drx_aatrox_sword", "slu:grave_lord_sword", "slu:wizard_sword", "slu:cogwheel", "slu:legendary_drx_aatrox_sword", "slu:legendary_prestige_bloodmoon_aatrox_sword", "slu:dark_monarch_basic_mace", "slu:greatsword", "slu:grand_reckoning_claw", "slu:tower_knight_spear", "slu:blood_spell_longsword", "slu:charred_axe", "slu:legendary_cinder_king_sword", "slu:lightning_spell_sword", "slu:legendary_lightning_spell_sword", "slu:crucible_knight_sword", "slu:crystal_glaive", "slu:legendary_rhaast_scythe", "slu:morgott_cursed_sword", "epicfight:stone_dagger", "slu:green_crystal_staff", "slu:legendary_vandal_jax_staff", "minecraft:crossbow", "slu:wolf_knight_sword", "slu:legendary_ornstein_spear", "slu:notch_sword", "epicfight:glove", "epicfight:stone_longsword", "minecraft:golden_sword", "slu:prestige_drx_aatrox_sword", "slu:gundyr_axespear", "slu:night_crow_sword", "slu:mecha_darius_axe", "slu:chaos_knight_sword", "slu:legendary_soul_of_cinder_sword", "slu:radahn_lightning_sword", "slu:legendary_black_blade", "slu:spear", "slu:mecha_jingubang", "slu:scythe", "slu:halberd", "slu:legendary_executioner_sword", "slu:radahn_sword", "slu:legendary_highnoon_knight_axe", "slu:blessed_dagger", "slu:legendary_mace", "slu:slave_knight_sword", "slu:renegade_claw", "slu:legendary_blood_trident", "epicfight:iron_dagger", "epicfight:iron_tachi", "epicfight:golden_dagger", "epicfight:diamond_longsword", "slu:legendary_justicar_aatrox_sword", "slu:bloodmoon_aatrox_sword", "slu:legendary_longsword", "epicfight:diamond_spear", "epicfight:wooden_tachi", "slu:legendary_godfrey_axe", "slu:mercury_hammer", "slu:monarch_basic_mace", "slu:legendary_wolf_knight_sword", "slu:legendary_gundyr_axespear", "epicfight:stone_spear", "slu:legendary_slave_knight_sword", "slu:mace", "slu:master_katana", "epicfight:netherite_spear", "slu:basic_chosen_pantheon_spear", "slu:warrior_king_axe", "slu:greedy_sword", "slu:double_barrel_shotgun", "slu:legendary_elderwood_jingubang", "slu:legendary_aatrox_sword", "slu:vandal_jax_staff", "slu:white_flame_sword", "epicfight:golden_greatsword", "slu:legendary_spiral_sword", "slu:margit_wand", "minecraft:bow", "slu:black_katana", "slu:legendary_renekton_twinblade", "slu:rusty_steel_mace", "slu:great_battle_hammer", "slu:legendary_mecha_aatrox_sword", "slu:legendary_primordian_aatrox_sword", "slu:legendary_jingubang", "slu:berserk_greatsword", "slu:legendary_warrior_king_axe", "slu:legendary_storm_curved_sword", "slu:soul_of_cinder_sword", "slu:legendary_godskin_peeler", "slu:jingubang", "slu:claymore", "slu:rhaast_scythe", "slu:legendary_victorious_aatrox_sword", "slu:folded_saw_cleaver", "slu:mecha_aatrox_sword", "slu:grand_trial_sword", "slu:black_dagger", "epicfight:netherite_dagger", "slu:dark_monarch_mace", "epicfight:netherite_longsword", "slu:farron_greatsword", "minecraft:trident", "slu:dark_axe", "epicfight:netherite_tachi", "slu:hunter_axe", "slu:divine_sword", "epicfight:uchigatana", "epicfight:wooden_longsword", "slu:legendary_berserk_greatsword", "slu:godfrey_axe", "slu:farron_dagger", "slu:black_blade", "slu:basic_grand_reckoning_claw", "epicfight:bokken", "slu:malenia_sword", "slu:moonlight_sword", "slu:ringed_knight_sword", "minecraft:iron_sword", "slu:legendary_mecha_darius_axe", "slu:cinder_king_greatsword", "epicfight:stone_tachi", "slu:blood_blade", "slu:legendary_dragon_slayer_axe", "slu:darkmoon_greatsword", "slu:dragon_guardian_spear", "slu:legendary_dragon_guardian_spear", "slu:victorious_aatrox_sword", "slu:legendary_magic_staff", "slu:legendary_blood_blade", "slu:lunar_eclipse_aatrox_sword", "slu:charred_silver_sword", "slu:godskin_peeler", "epicfight:diamond_dagger", "epicfight:wooden_greatsword", "slu:lance_of_longinus", "epicfight:wooden_dagger", "slu:aatrox_sword", "slu:legendary_lunar_eclipse_aatrox_sword", "epicfight:stone_greatsword", "slu:nightbringer_sword", "slu:spiral_sword", "slu:legendary_lightning_spear", "slu:lightning_spear", "minecraft:diamond_sword", "epicfight:diamond_greatsword", "slu:kaiser_mace", "slu:executioner_sword", "slu:longsword", "slu:legendary_kaiser_mace", "slu:crucible_knight_spear", "minecraft:stone_sword", "slu:rock_club", "slu:storm_curved_sword", "slu:viking_axe", "epicfight:golden_spear", "epicfight:golden_longsword", "slu:sylas_chain", "slu:sickle", "slu:legendary_god_staff", "slu:barbarian_club", "epicfight:iron_longsword", "slu:justicar_aatrox_sword", "minecraft:wooden_sword", "slu:monarch_mace", "slu:basic_nightbringer_sword", "epicfight:iron_spear", "slu:silver_spear", "slu:blessed_hammer", "slu:legendary_radahn_lightning_sword", "slu:renekton_twinblade", "slu:marika_hammer", "slu:god_staff", "slu:prestige_bloodmoon_aatrox_sword", "slu:highnoon_knight_axe", "slu:master_staff", "slu:basic_sett_fist", "slu:sett_fist", "slu:dragon_slayer_axe", "slu:drx_aatrox_sword", "slu:oni_blade", "epicfight:iron_greatsword", "slu:saw_cleaver", "slu:noble_sword", "slu:dark_spear", "epicfight:diamond_tachi", "slu:greathammer", "slu:legendary_crucible_knight_sword", "slu:legendary_green_crystal_staff", "slu:legendary_mecha_jingubang", "slu:legendary_hunter_axe", "slu:chosen_pantheon_spear", "slu:sacred_relic_sword", "minecraft:netherite_sword", "slu:saber", "slu:legendary_bloodmoon_aatrox_sword", "slu:sai", "slu:legendary_morgott_cursed_sword", "slu:legendary_marika_hammer", "epicfight:wooden_spear", "slu:blood_trident", "slu:ornstein_spear", "slu:primordian_aatrox_sword", "epicfight:netherite_greatsword", "slu:dagger", "slu:creator_staff", "slu:talon_claw", "slu:devil_hand"]
+	mining_preferred_items = []
+
+	[ingame.ui]
+		stamina_bar_x = 120
+		stamina_bar_y = 10
+		#Allowed Values: LEFT, RIGHT, CENTER
+		stamina_bar_x_base = "RIGHT"
+		#Allowed Values: TOP, BOTTOM, CENTER
+		stamina_bar_y_base = "BOTTOM"
+		weapon_innate_x = 42
+		weapon_innate_y = 48
+		#Allowed Values: LEFT, RIGHT, CENTER
+		weapon_innate_x_base = "RIGHT"
+		#Allowed Values: TOP, BOTTOM, CENTER
+		weapon_innate_y_base = "BOTTOM"
+		passives_x = 70
+		passives_y = 36
+		#Allowed Values: LEFT, RIGHT, CENTER
+		passives_x_base = "RIGHT"
+		#Allowed Values: TOP, BOTTOM, CENTER
+		passives_y_base = "BOTTOM"
+		#Allowed Values: HORIZONTAL, VERTICAL
+		passives_align_direction = "HORIZONTAL"
+		charging_bar_x = -119
+		charging_bar_y = 60
+		#Allowed Values: LEFT, RIGHT, CENTER
+		charging_bar_x_base = "CENTER"
+		#Allowed Values: TOP, BOTTOM, CENTER
+		charging_bar_y_base = "CENTER"
+
+	[ingame.camera]
+		#Allowed Values: ALWAYS_BACK, WHEN_AIMING, ALWAYS
+		camera_mode = "WHEN_AIMING"
+		#Range: -10 ~ 10
+		horizontal_location = -5
+		#Range: -2 ~ 5
+		vertical_location = 0
+		#Range: 6 ~ 10
+		zoom = 6
+		#Range: 5 ~ 25
+		lock_on_range = 20
+		lock_on_quick_shift = true
+

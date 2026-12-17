@@ -1,0 +1,13 @@
+name = "fps on screen"
+filename = "fps-shower 1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/LAdtsqVZ/versions/aJg3d74F/fps-shower%201.20.1.jar"
+hash-format = "sha512"
+hash = "6b2bd86ca03e01af7e3fb7dd8465be9d4abd4a84cb6b53f303bc95276f2fb0255251ee8dcc028c8f52a0cfe30833d99e8db3de2784fbb0748a1a133f94415b1e"
+
+[update]
+[update.modrinth]
+mod-id = "LAdtsqVZ"
+version = "aJg3d74F"

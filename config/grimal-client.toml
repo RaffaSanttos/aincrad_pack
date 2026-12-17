@@ -1,0 +1,33 @@
+
+[HUD_de_Alerta]
+	#Size/scale of the on-screen alert text (smaller = sharper)
+	#Tamanho/escala do texto de alerta na tela (menor = mais nítido)
+	#Range: 0.1 ~ 2.0
+	alertScale = 0.75
+	#Distance in pixels from the right edge of the screen
+	#Distância (em pixels) da borda direita da tela
+	#Range: 0 ~ 1000
+	alertXOffset = 15
+	#Vertical position (Y) of the alert from the top of the screen
+	#Posição vertical (Y) do alerta a partir do topo da tela
+	#Range: 0 ~ 2000
+	alertY = 60
+	#How long the alert stays on screen, in ticks (20 ticks = 1 second)
+	#Duração do alerta na tela em ticks (20 ticks = 1 segundo)
+	#Range: 20 ~ 1200
+	alertDurationTicks = 100
+
+[HUD_de_Mana]
+	#Scale of the on-screen mana bar
+	#Escala da barra de mana na tela
+	#Range: 0.5 ~ 2.0
+	manaHudScale = 1.0
+	#Horizontal offset from the center of the screen
+	#Deslocamento horizontal a partir do centro da tela
+	#Range: -500 ~ 500
+	manaHudXOffset = -10
+	#Vertical offset from the hunger bar
+	#Deslocamento vertical a partir da barra de fome
+	#Range: 0 ~ 500
+	manaHudYOffset = 49
+

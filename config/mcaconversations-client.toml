@@ -1,0 +1,29 @@
+
+[display]
+	#Render supported dialogue choices as a responsive numbered list.
+	numberedResponses = true
+	#Allow number keys to select visible choices while a dialogue screen owns focus.
+	#Disabled automatically when numberedResponses is false so invisible mappings never exist.
+	numericResponseShortcuts = true
+	#Let an unmodified digit select a pending chat response when the chat input is empty.
+	chatNumericShortcuts = true
+	#Show the compact keyboard and paging hint below the response list.
+	showResponseControlHints = true
+	#Use the enhanced Minecraft-style panel, badges, shadows and focused-row depth.
+	enhancedConversationVisuals = true
+	#Conversation motion: FULL uses short state-driven movement, REDUCED uses fades only,
+	#and OFF changes visual state immediately.
+	#Allowed Values: FULL, REDUCED, OFF
+	motionMode = "FULL"
+	#Visual preset: GOLD, HIGH_CONTRAST, or CLASSIC_1_4.
+	#Allowed Values: GOLD, HIGH_CONTRAST, CLASSIC_1_4
+	visualStyle = "GOLD"
+	#Opacity of the main conversation surfaces. Text and focus outlines stay opaque.
+	#Range: 0.65 ~ 1.0
+	panelOpacity = 0.93
+	#Volume multiplier for response focus, page and confirmation sounds. Zero disables them.
+	#Range: 0.0 ~ 1.0
+	uiSoundVolume = 0.65
+	#Render an unambiguous speaking villager name in the active accent color and bold weight.
+	speakerNameAccent = true
+

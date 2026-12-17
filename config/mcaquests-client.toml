@@ -1,0 +1,38 @@
+
+[client]
+	#Inject the Quests button into MCA's villager interaction menu.
+	showQuestButtonInMcaMenu = true
+	#Show a short read-only summary of Townstead state under each Townstead quest in the
+	#log -- the villager's trade and tier, the need or schedule the quest is about, the
+	#village's spirit. Server-rendered, so this only hides it for you; it has no effect on
+	#quests, and nothing is shown for quests that are not about Townstead state.
+	showTownsteadQuestContext = true
+	showQuestToasts = true
+	showQuestTrackerHud = true
+	#Add a line to the quest tracker naming the villager the quest wants you to find, with
+	#the distance to them and which way to turn. Shown only while the quest is not yet ready
+	#to hand in. Needs showQuestTrackerHud.
+	showQuestTargetDirection = true
+	playQuestSounds = true
+	#How many quests the tracker HUD shows at once.
+	#Range: 1 ~ 15
+	questTrackerMaxEntries = 5
+	#Draw a translucent background behind the quest tracker HUD.
+	questTrackerBackground = true
+	#Screen corner the quest tracker HUD anchors to: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT.
+	#Allowed Values: TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT
+	questTrackerAnchor = "TOP_LEFT"
+	#Quest tracker horizontal offset in pixels from its anchored corner.
+	#Range: 0 ~ 10000
+	questTrackerX = 4
+	#Quest tracker vertical offset in pixels from its anchored corner.
+	#Range: 0 ~ 10000
+	questTrackerY = 4
+	#Show participating community projects in the HUD tracker.
+	showProjectTrackerHud = true
+	#How many community projects the tracker HUD shows at once.
+	#Range: 1 ~ 10
+	projectTrackerMaxEntries = 3
+	#Show a toast when the village opens a new situation that needs help (0.8.0).
+	showSituationToast = true
+

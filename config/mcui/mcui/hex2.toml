@@ -1,0 +1,19 @@
+
+[hud]
+	#Whether to show a vertical hotbar (true = vertical, false = horizontal)
+	vertical_hotbar = "true"
+	#Offset on the X axis for the health bar
+	health_offset_x = "4.0"
+	#Offset on the y axis for the health bar
+	health_offset_y = "4.0"
+	#Hide experience section of the HUD
+	hide_exp = "false"
+	#Hide health numbers section of the HUD
+	hide_hp = "false"
+
+[debug]
+	#Enable the theme\'s debug mode
+	debug_mode = "false"
+	#Testing choice setting
+	test_choice = "one"
+

@@ -1,0 +1,13 @@
+name = "MCA Reborn"
+filename = "minecraft-comes-alive-7.7.0-beta.2+1.20.1-universal.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1W98a849/versions/LNwJsOHE/minecraft-comes-alive-7.7.0-beta.2%2B1.20.1-universal.jar"
+hash-format = "sha512"
+hash = "bfed30da986737ae26fb72bfde13429a5b1a9be5799066d3b2bc633d0f248c17124d0c8c19fce9e6972d65a03e0875717368db5a942eef6cfb69f3502435ced8"
+
+[update]
+[update.modrinth]
+mod-id = "1W98a849"
+version = "LNwJsOHE"
