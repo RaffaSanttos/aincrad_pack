@@ -724,7 +724,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcui-3.0.0-BETA-forge.jar"
-hash = "082f4777dd8132bd1915fbc9f487bec046d2b1247d3bb559856adc67a9dd2dd2"
+hash = "8f4ca53e1d70cfe89fc3e59f02c435bb1b2f15793ea1dc48c0d2b7d8464235ad"
 
 [[files]]
 file = "mods/minecolonies-1.20.1-1.1.1278-snapshot.jar"
