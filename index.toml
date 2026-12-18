@@ -503,8 +503,8 @@ file = "mods/Epic Arcana 1.0.4 [1.20.1].jar"
 hash = "5b6a08fab5ec1eab85d6ce50138dba40be6298e00107c767e3bb98179873aa17"
 
 [[files]]
-file = "mods/EpicVanguard 1.1.0 [1.20.1].jar"
-hash = "8f98542d5e9bd6957f648f40d00660380f53c83868f2230354a977e41aca192b"
+file = "mods/EpicVanguard 1.1.1 [1.20.1].jar"
+hash = "b6e49a02180765d9e150a8fb19672d2eb56a6657526fca9e243f7353efe417b0"
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
