@@ -695,7 +695,7 @@ metafile = true
 
 [[files]]
 file = "mods/mcui-3.0.0-BETA-forge.jar"
-hash = "9a72123d49a535525a1bc0879d72c25cf0e621bba09bf9959b881494d2988ae6"
+hash = "a7bf2b56257a189200ae6b15c15d4a05458d5b92d80ac880765c028475d907af"
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
